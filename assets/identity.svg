@@ -12,10 +12,10 @@
 <g fill="none" stroke="url(#accent)" stroke-width="2.5"><path d="M821 38A112 112 0 0 1 933 150" stroke-linecap="round"/><path d="M821 262A112 112 0 0 1 709 150" stroke-linecap="round"/><animateTransform attributeName="transform" type="rotate" from="0 821 150" to="360 821 150" dur="18s" repeatCount="indefinite"/></g>
 <path d="M802 132l-19 18 19 18m38-36 19 18-19 18m-12-45-14 54" stroke="#e9ddff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 <circle cx="43" cy="38" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
-<g font-family="ui-monospace,Consolas,monospace"><text x="57" y="42" font-size="12" letter-spacing="2" fill="#aaa1c7">ODIUM STUDIO / PERSONAL PORTFOLIO</text><text x="39" y="97" font-size="12" letter-spacing="3" fill="#a78bfa">CREATIVE × TECHNICAL</text></g>
+<g font-family="ui-monospace,Consolas,monospace"><text x="57" y="42" font-size="12" letter-spacing="2" fill="#aaa1c7">Odium Studio / PERSONAL PORTFOLIO</text><text x="39" y="97" font-size="12" letter-spacing="3" fill="#a78bfa">CREATIVE × TECHNICAL</text></g>
 <g font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="-1"><text x="38" y="148" font-size="46" fill="#f5f3ff">HASAN ÇAĞIN</text><text x="38" y="196" font-size="46" fill="#c4b5fd">YILDIRIM</text></g>
 <rect x="40" y="214" width="600" height="2" rx="1" fill="url(#accent)"/>
 <text x="40" y="239" fill="#e1dbea" font-size="13" letter-spacing="1" font-family="Arial,Helvetica,sans-serif">GAME DEVELOPMENT / REVERSE ENGINEERING / CREATIVE DIRECTION</text>
-<text x="40" y="271" fill="#9a91b5" font-size="11" letter-spacing="1.5" font-family="ui-monospace,Consolas,monospace">ANALYZE. CREATE. EXPERIENCE.</text>
-<text x="958" y="271" text-anchor="end" fill="#9a91b5" font-size="11" font-family="ui-monospace,Consolas,monospace">TR / 01</text>
+<text x="40" y="271" fill="#9a91b5" font-size="11" letter-spacing="1.5" font-family="ui-monospace,Consolas,monospace">GAME DEVELOPMENT &amp; TECHNICAL RESEARCH</text>
+<text x="958" y="271" text-anchor="end" fill="#9a91b5" font-size="11" font-family="ui-monospace,Consolas,monospace">EN / 01</text>
 </svg>
