@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Hasan Çağın Yıldırım — creative and technical developer">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b15"/><stop offset="1" stop-color="#17112c"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern>
+<radialGradient id="halo"><stop stop-color="#7c3aed" stop-opacity=".25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="998" height="298" rx="18" fill="url(#bg)" stroke="#40345f"/>
+<rect x="2" y="2" width="996" height="296" rx="17" fill="url(#grid)"/>
+<circle cx="821" cy="150" r="140" fill="url(#halo)"/>
+<g fill="none" stroke="#a78bfa" stroke-opacity=".24"><circle cx="821" cy="150" r="112"/><circle cx="821" cy="150" r="88"/><circle cx="821" cy="150" r="62"/><path d="M709 150h224M821 38v224" stroke-dasharray="3 7"/><path d="M821 38l112 112-112 112-112-112z"/></g>
+<g fill="none" stroke="url(#accent)" stroke-width="2.5"><path d="M821 38A112 112 0 0 1 933 150" stroke-linecap="round"/><path d="M821 262A112 112 0 0 1 709 150" stroke-linecap="round"/><animateTransform attributeName="transform" type="rotate" from="0 821 150" to="360 821 150" dur="18s" repeatCount="indefinite"/></g>
+<path d="M802 132l-19 18 19 18m38-36 19 18-19 18m-12-45-14 54" stroke="#e9ddff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="43" cy="38" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<g font-family="ui-monospace,Consolas,monospace"><text x="57" y="42" font-size="12" letter-spacing="2" fill="#aaa1c7">ODIUM STUDIO / PERSONAL PORTFOLIO</text><text x="39" y="97" font-size="12" letter-spacing="3" fill="#a78bfa">CREATIVE × TECHNICAL</text></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="700" letter-spacing="-1"><text x="38" y="148" font-size="46" fill="#f5f3ff">HASAN ÇAĞIN</text><text x="38" y="196" font-size="46" fill="#c4b5fd">YILDIRIM</text></g>
+<rect x="40" y="214" width="600" height="2" rx="1" fill="url(#accent)"/>
+<text x="40" y="239" fill="#e1dbea" font-size="13" letter-spacing="1" font-family="Arial,Helvetica,sans-serif">GAME DEVELOPMENT / REVERSE ENGINEERING / CREATIVE DIRECTION</text>
+<text x="40" y="271" fill="#9a91b5" font-size="11" letter-spacing="1.5" font-family="ui-monospace,Consolas,monospace">ANALYZE. CREATE. EXPERIENCE.</text>
+<text x="958" y="271" text-anchor="end" fill="#9a91b5" font-size="11" font-family="ui-monospace,Consolas,monospace">TR / 01</text>
+</svg>
