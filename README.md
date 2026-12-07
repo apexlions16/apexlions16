@@ -1,67 +1,63 @@
 <div align="center">
 
-<img src="assets/identity.svg" width="100%" alt="Hasan Çağın Yıldırım — Game development, reverse engineering and creative direction" />
+<img src="assets/identity-tr.svg" width="100%" alt="Hasan Çağın Yıldırım — Oyun geliştirme, tersine mühendislik ve yaratıcı yönetmenlik" />
 
-**English · [Türkçe](README.tr.md)**
+**Türkçe · [English](README.en.md)**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Game+Development;Reverse+Engineering;Creative+Direction;Interactive+Storytelling" alt="Game development, reverse engineering, creative direction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Oyun+Geli%C5%9Ftirme;Tersine+M%C3%BChendislik;Yarat%C4%B1c%C4%B1+Y%C3%B6netmenlik;Etkile%C5%9Fimli+Hik%C3%A2ye+Anlat%C4%B1m%C4%B1" alt="Oyun geliştirme, tersine mühendislik, yaratıcı yönetmenlik" />
 
-[![OdiuM Studio](https://img.shields.io/badge/OdiuM%20Studio-6D28D9?style=for-the-badge)](https://odiumtr.com)
-[![Public Work](https://img.shields.io/badge/Public%20Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/apexlions16?tab=repositories)
+[![Odium Studio](https://img.shields.io/badge/Odium%20Studio-6D28D9?style=for-the-badge)](https://odiumtr.com)
+[![Projeler](https://img.shields.io/badge/Projeler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/apexlions16?tab=repositories)
 ![Türkiye](https://img.shields.io/badge/T%C3%BCrkiye-30363D?style=for-the-badge)
 
 </div>
 
 ---
 
-## `01` / The intersection of engineering and art
+## Hakkımda
 
-I'm Hasan Çağın Yıldırım, a game developer, creative director and screenwriter working across interactive entertainment, software development and reverse engineering.
+Hasan Çağın Yıldırım. **Odium Studio** bünyesinde oyun geliştirme, tersine mühendislik ve yaratıcı yönetmenlik üzerine çalışıyorum. Oyun dosyalarını incelemek, diyalog ve ses verilerini eşleştirmek, yerelleştirme için araçlar geliştirmek teknik tarafta en çok uğraştığım işler arasında. Bunun yanında senaryo yazıyor ve oyun projelerinin yaratıcı süreçlerini yönetiyorum.
 
-At **OdiuM Studio**, I combine technical investigation with cinematic storytelling, creative production and localization. My work spans understanding how existing systems function and designing new experiences from the ground up.
+## Çalışma alanlarım
 
-## `02` / Core disciplines
-
-| Discipline | Focus |
+| Alan | Odak |
 | :--- | :--- |
-| 🎮 **Game Development** | Gameplay, immersive environments and interactive experiences |
-| 🔍 **Reverse Engineering** | Game file structures, binary inspection and resource formats |
-| 🛠️ **Tools & Automation** | Custom utilities, data processing and production workflows |
-| 🎬 **Creative Direction** | Cinematic vision, production planning and team coordination |
-| ✍️ **Narrative Design** | Screenwriting, characters and worldbuilding |
-| 🎙️ **Game Localization** | Dialogue, subtitles, voice production and asset integration |
+| 🎮 **Oyun Geliştirme** | Oynanış, sürükleyici ortamlar ve etkileşimli deneyimler |
+| 🔍 **Tersine Mühendislik** | Oyun dosya yapıları, ikili dosya incelemesi ve kaynak biçimleri |
+| 🛠️ **Araç Geliştirme ve Otomasyon** | Özel yardımcı yazılımlar, veri işleme ve üretim süreçleri |
+| 🎬 **Yaratıcı Yönetmenlik** | Sinematik vizyon, prodüksiyon planlaması ve ekip koordinasyonu |
+| ✍️ **Anlatı Tasarımı** | Senaryo, karakter geliştirme ve dünya inşası |
+| 🎙️ **Oyun Yerelleştirmesi** | Diyaloglar, altyazılar, seslendirme ve kaynak entegrasyonu |
 
-## `03` / Reverse engineering & game research
+## Tersine mühendislik (Reverse Engineering)
 
-> Understanding how a system works is the foundation for building better tools around it.
-
-| Research area | Practical focus |
+| Araştırma alanı | Uygulama odağı |
 | :--- | :--- |
-| **Game file analysis** | Investigating directory structures, archives, resource containers and metadata |
-| **Binary and format analysis** | Inspecting executable and binary structures, identifying signatures and interpreting data layouts |
-| **Asset processing** | Extracting and organizing permitted audio, subtitles, UI text and other game resources |
-| **Data reconstruction** | Mapping resource identifiers, dialogue entries and audio references |
-| **Localization pipelines** | Preparing translated assets, investigating compatible reintegration and validating results |
-| **Compatibility research** | Windows and Linux game environments, Wine and Proton workflows |
-| **Custom tooling** | Developing scripts and utilities to automate repetitive analysis and verification |
+| **Oyun dosyası analizi** | Dizin yapıları, arşivler, kaynak kapsayıcıları ve meta verilerin incelenmesi |
+| **İkili dosya ve format analizi** | Yürütülebilir ve ikili dosya yapılarının incelenmesi, imzaların tespiti ve veri düzenlerinin yorumlanması |
+| **Oyun kaynaklarının işlenmesi** | İzinli ses, altyazı, arayüz metni ve diğer kaynakların çıkarılması ve düzenlenmesi |
+| **Veri eşleştirme** | Kaynak kimlikleri, diyalog satırları ve ses referanslarının eşleştirilmesi |
+| **Yerelleştirme süreçleri** | Çevrilmiş kaynakların hazırlanması, uyumlu geri entegrasyonun araştırılması ve sonuçların doğrulanması |
+| **Uyumluluk araştırmaları** | Windows ve Linux oyun ortamları, Wine ve Proton iş akışları |
+| **Özel araç geliştirme** | Tekrarlanan analiz ve doğrulama işlemlerini otomatikleştiren betikler ve yardımcı yazılımlar |
 
-My focus is authorized research, interoperability, preservation and localization, respecting applicable licenses and access controls.
+Bu çalışmaları yerelleştirme, uyumluluk ve izinli araştırma kapsamında yürütüyorum; DRM korumalarını aşmaya yönelik işlem yapmıyorum.
 
-## `04` / Technology & production environment
+## Kullandığım araçlar ve teknolojiler
 
-**Game Development & 3D**
+**Oyun Geliştirme ve 3B**
 
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
-**Code & Version Control**
+**Kod ve Sürüm Kontrolü**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white)
 
-**Systems & Compatibility**
+**Sistemler ve Uyumluluk**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
@@ -69,14 +65,14 @@ My focus is authorized research, interoperability, preservation and localization
 ![Steam](https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white)
 ![Proton](https://img.shields.io/badge/Proton-6D28D9?style=for-the-badge&logo=steam&logoColor=white)
 
-**Reverse Engineering & Data**
+**Tersine Mühendislik ve Veri**
 
 ![Binary Analysis](https://img.shields.io/badge/Binary%20Analysis-40266F?style=for-the-badge)
 ![File Formats](https://img.shields.io/badge/File%20Formats-4338CA?style=for-the-badge)
 ![Asset Research](https://img.shields.io/badge/Asset%20Research-0E7490?style=for-the-badge)
 ![Data Mapping](https://img.shields.io/badge/Data%20Mapping-0F766E?style=for-the-badge)
 
-**Narrative & Audio**
+**Anlatı ve Ses**
 
 ![Screenwriting](https://img.shields.io/badge/Screenwriting-6D28D9?style=for-the-badge)
 ![Narrative Design](https://img.shields.io/badge/Narrative%20Design-7C3AED?style=for-the-badge)
@@ -85,22 +81,11 @@ My focus is authorized research, interoperability, preservation and localization
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Celtx](https://img.shields.io/badge/Celtx-2763AD?style=for-the-badge)
 
-## `05` / From research to production
-
-```text
- RESEARCH     ->  ANALYSIS       ->  TOOLING
- Understand      Map structures     Build utilities
-                                        |
-                                        v
- VALIDATION   <-  INTEGRATION    <-  PRODUCTION
- Test & refine    Connect assets     Create & localize
-```
-
-## `06` / Development activity
+## GitHub aktivitem
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=apexlions16&amp;bg_color=0d1117&amp;color=c4b5fd&amp;line=8b5cf6&amp;point=22d3ee&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=apexlions16&amp;bg_color=0d1117&amp;color=c4b5fd&amp;line=8b5cf6&amp;point=22d3ee&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub katkı grafiği" />
 
 </div>
 
@@ -108,9 +93,7 @@ My focus is authorized research, interoperability, preservation and localization
 
 <div align="center">
 
-**Understand systems. Create worlds. Design experiences.**
-
-[![OdiuM Studio](https://img.shields.io/badge/OdiuM%20Studio-7C3AED?style=for-the-badge)](https://odiumtr.com)
+[![Odium Studio](https://img.shields.io/badge/Odium%20Studio-7C3AED?style=for-the-badge)](https://odiumtr.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:09090b,50:312e81,100:7c3aed&amp;height=85&amp;section=footer" width="100%" alt="" />
 
