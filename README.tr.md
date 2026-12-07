@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/identity.svg" width="100%" alt="Hasan Çağın Yıldırım — Oyun geliştirme, tersine mühendislik ve yaratıcı yönetmenlik" />
+<img src="assets/identity-tr.svg" width="100%" alt="Hasan Çağın Yıldırım — Oyun geliştirme, tersine mühendislik ve yaratıcı yönetmenlik" />
 
-**[English](README.md) · Türkçe**
+**Türkçe · [English](README.en.md)**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Oyun+Geli%C5%9Ftirme;Tersine+M%C3%BChendislik;Yarat%C4%B1c%C4%B1+Y%C3%B6netmenlik;Etkile%C5%9Fimli+Hik%C3%A2ye+Anlat%C4%B1m%C4%B1" alt="Oyun geliştirme, tersine mühendislik, yaratıcı yönetmenlik" />
 
-[![OdiuM Studio](https://img.shields.io/badge/OdiuM%20Studio-6D28D9?style=for-the-badge)](https://odiumtr.com)
+[![Odium Studio](https://img.shields.io/badge/Odium%20Studio-6D28D9?style=for-the-badge)](https://odiumtr.com)
 [![Projeler](https://img.shields.io/badge/Projeler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/apexlions16?tab=repositories)
 ![Türkiye](https://img.shields.io/badge/T%C3%BCrkiye-30363D?style=for-the-badge)
 
@@ -14,13 +14,11 @@
 
 ---
 
-## `01` / Mühendislik ve sanatın kesişiminde
+## Hakkımda
 
-Ben Hasan Çağın Yıldırım. Oyun geliştirme, yaratıcı yönetmenlik, senaryo yazarlığı ve tersine mühendislik alanlarında çalışıyorum.
+Hasan Çağın Yıldırım. **Odium Studio** bünyesinde oyun geliştirme, tersine mühendislik ve yaratıcı yönetmenlik üzerine çalışıyorum. Oyun dosyalarını incelemek, diyalog ve ses verilerini eşleştirmek, yerelleştirme için araçlar geliştirmek teknik tarafta en çok uğraştığım işler arasında. Bunun yanında senaryo yazıyor ve oyun projelerinin yaratıcı süreçlerini yönetiyorum.
 
-**OdiuM Studio** bünyesinde teknik araştırmayı sinematik hikâye anlatımı, yaratıcı prodüksiyon ve yerelleştirme ile bir araya getiriyorum. Mevcut sistemlerin nasıl çalıştığını anlamaktan sıfırdan yeni deneyimler tasarlamaya kadar uzanan bir üretim alanım var.
-
-## `02` / Uzmanlık alanları
+## Çalışma alanlarım
 
 | Alan | Odak |
 | :--- | :--- |
@@ -31,9 +29,7 @@ Ben Hasan Çağın Yıldırım. Oyun geliştirme, yaratıcı yönetmenlik, senar
 | ✍️ **Anlatı Tasarımı** | Senaryo, karakter geliştirme ve dünya inşası |
 | 🎙️ **Oyun Yerelleştirmesi** | Diyaloglar, altyazılar, seslendirme ve kaynak entegrasyonu |
 
-## `03` / Tersine mühendislik ve oyun araştırmaları
-
-> Bir sistemin nasıl çalıştığını anlamak, o sistem etrafında daha iyi araçlar geliştirmenin temelidir.
+## Tersine mühendislik (Reverse Engineering)
 
 | Araştırma alanı | Uygulama odağı |
 | :--- | :--- |
@@ -45,9 +41,9 @@ Ben Hasan Çağın Yıldırım. Oyun geliştirme, yaratıcı yönetmenlik, senar
 | **Uyumluluk araştırmaları** | Windows ve Linux oyun ortamları, Wine ve Proton iş akışları |
 | **Özel araç geliştirme** | Tekrarlanan analiz ve doğrulama işlemlerini otomatikleştiren betikler ve yardımcı yazılımlar |
 
-Çalışmalarım izinli araştırma, birlikte çalışabilirlik, dijital koruma ve yerelleştirme odaklıdır; lisanslara ve erişim kontrollerine saygı gösteririm.
+Bu çalışmaları yerelleştirme, uyumluluk ve izinli araştırma kapsamında yürütüyorum; DRM korumalarını aşmaya yönelik işlem yapmıyorum.
 
-## `04` / Teknoloji ve üretim ortamı
+## Kullandığım araçlar ve teknolojiler
 
 **Oyun Geliştirme ve 3B**
 
@@ -85,18 +81,7 @@ Ben Hasan Çağın Yıldırım. Oyun geliştirme, yaratıcı yönetmenlik, senar
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Celtx](https://img.shields.io/badge/Celtx-2763AD?style=for-the-badge)
 
-## `05` / Araştırmadan üretime
-
-```text
- ARAŞTIRMA    ->  ANALİZ         ->  ARAÇ GELİŞTİRME
- Sistemi anla     Yapıları eşle      Otomasyon oluştur
-                                         |
-                                         v
- DOĞRULAMA    <-  ENTEGRASYON    <-  ÜRETİM
- Test et          Kaynakları bağla   Üret ve yerelleştir
-```
-
-## `06` / Geliştirme aktivitesi
+## GitHub aktivitem
 
 <div align="center">
 
@@ -108,9 +93,7 @@ Ben Hasan Çağın Yıldırım. Oyun geliştirme, yaratıcı yönetmenlik, senar
 
 <div align="center">
 
-**Sistemleri çözümle. Dünyalar yarat. Deneyimler tasarla.**
-
-[![OdiuM Studio](https://img.shields.io/badge/OdiuM%20Studio-7C3AED?style=for-the-badge)](https://odiumtr.com)
+[![Odium Studio](https://img.shields.io/badge/Odium%20Studio-7C3AED?style=for-the-badge)](https://odiumtr.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:09090b,50:312e81,100:7c3aed&amp;height=85&amp;section=footer" width="100%" alt="" />
 
